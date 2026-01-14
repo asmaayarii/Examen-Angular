@@ -1,0 +1,11 @@
+<a routerLink="/" class="btn btn-outline-secondary mb-4">
+  ← Retour à la liste
+</a>
+
+<h1>{{ book?.title }}</h1>
+
+<p>
+  {{
+    book?.description?.value || book?.description || 'Aucune description disponible.'
+  }}
+</p>

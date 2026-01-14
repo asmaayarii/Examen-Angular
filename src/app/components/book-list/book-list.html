@@ -1,0 +1,23 @@
+<div class="container mt-4">
+  <div class="row">
+    @for (book of booksList; track $index) {
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <a
+            [routerLink]="['/book', book.key.replace('/works/', '')]"
+            class="text-decoration-none text-dark"
+          >
+            <img
+              [src]="'https://covers.openlibrary.org/b/id/' + book.cover_id + '-M.jpg'"
+              class="card-img-top"
+              alt="cover"
+            />
+            <div class="card-body">
+              <p class="card-title fw-bold">{{ book.title }}</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    }
+  </div>
+</div>
